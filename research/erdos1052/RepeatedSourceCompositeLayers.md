@@ -1,5 +1,7 @@
 # The first repeated-source factor is composite on the two lowest valuation layers
 
+**Prior result, 29 November 2026.** On the sole-repeated-257 branch, @Krgrocon had already excluded the entire layer v₂(e)=23, including e=8,388,608. The numerical restrictions below on that layer are redundant. The charge arguments may still be applied under their stated hypotheses elsewhere. [Merged Lean proof, PR #59777](https://github.com/lefttosolve2/open-math-agents/pull/59777)
+
 On the sole-repeated-257 branch, let t=2^v₂(e) and A=(257^t+1)/2. If v₂(e) is 23 or 24 then A has at least two distinct ordinary prime factors. They are 1 mod 3·2^(v₂(e)+1). On layer 23 every such factor also exceeds 10¹⁶.
 
 For layer 23, 257^t≡−3 mod 7: 257≡5 mod 7, with 5²≡4, 5⁶≡1 and t≡2 mod 6. Hence 7 divides A+1. The common support includes 223, and 7 already divides 223+1. Since ordinary supply is unique, A cannot be an ordinary prime distinct from 223. The size of A rules out equality. The same reasoning applies for any odd v₂(e)≥3 on a support containing 223.
