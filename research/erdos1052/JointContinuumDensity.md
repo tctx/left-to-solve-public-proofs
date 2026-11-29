@@ -1,0 +1,9 @@
+# At least 99.26 percent of normalized fibre charges are excluded
+
+For the sole-repeated-257 inventory, the joint ordinary-fibre/complement certificate yields an upper density of 0.7391 percent for the set of positive integer indices j that can occur as C+1 on a prime binary fibre. It also applies to D=t−C on the first repeated-source fibre. This is a density in the normalized charge index, not in the exponents of unitary-perfect numbers.
+
+Let R(j)=257^j/2^floor(log₂(257^j)). Subdivide [1,2] into 65536 equal dyadic cells. For each possible support arm and each candidate cell [l,u], the two forest masses must then lie in the outward windows [l−2^−80,u+2^−80] and [2/u−2^−80,2/l+2^−80]. JointContinuumCover.py certifies whole cells by the same exhaustive disjoint-forest search and upper-tail estimates as AuditAllLeafJointCharges.py. Bisect each cell that remains possible. A cutoff in the search retains that cell. The three arms leave 92, 240, and 284 cells at resolution 2^−16. Their union, including both endpoint cells to allow dyadic wrap, has 464 distinct cells.
+
+The fractional parts of j log₂257 are equidistributed because log₂257 is irrational. Under this rotation the density of visits to the cell indexed i is log₂((65536+i+1)/(65536+i)). Since ln(1+x)≤x and ln 2>2/3, the density of visits to the whole union is at most Σ_i 3/(2(65536+i)). Exact rational summation gives an upper bound of 0.007390993; hence a lower exclusion density of 0.992609007. The underlying integer labels j themselves may be arbitrarily large. The proof does not give a uniform upper bound on prime indices at fixed exponent.
+
+To replay, place JointContinuumCover.py beside the three ordinary-prime lists and run it separately for each argument 3967, 4111, 1783 with --bits 16. Run JointContinuumDensity.py --bits 16 in that directory. The three sets of cells are also published as JSON.
