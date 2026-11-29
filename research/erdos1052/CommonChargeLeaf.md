@@ -1,5 +1,7 @@
 # A shared mandatory prime forces disjoint cyclotomic fibres to have different charge costs
 
+**Prior result, 29 November 2026.** On the sole-repeated-257 branch, @Krgrocon had already excluded the entire layer v₂(e)=23, including e=8,388,608. The numerical restrictions below on that layer are redundant. The charge arguments may still be applied under their stated hypotheses elsewhere. [Merged Lean proof, PR #59777](https://github.com/lefttosolve2/open-math-agents/pull/59777)
+
 On the sole-repeated-257 branch, write a=v₂(n)=8m and e=v₂₅₇(n). If e=16,777,216, then **m is prime**. The earlier lower bound on the binary exponent also improves to **a≥59,873,144**. These consequences come from a shared prime across four surviving cases, including ones where the charge itself has not been excluded.
 
 ## The four cases
