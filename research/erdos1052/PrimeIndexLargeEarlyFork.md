@@ -1,0 +1,14 @@
+# A progression forcing two arbitrarily large prime children within eight shifts
+
+Fix a positive integer K. Let L be the least common multiple of 2, 257², and all q−1 for odd primes q≤K other than 257. Consider any prime index ℓ dividing m=v₂(n)/8 on the sole-repeated-257 branch, with ℓ≡1 mod L and 96ℓ≥K. No cap on e=v₂₅₇(n) is necessary. Then one of the following must occur:
+
+* The binary quotient F=(256^ℓ+1)/257 has at least two distinct ordinary factors, both greater than K.
+* F is prime, and its first branching vertex has at least two distinct ordinary children, all greater than K. That vertex is among the first eight vertices on the initial path from F (counting F itself).
+
+For the first conclusion use squarefreeness and the actual balance congruence 96ℓ | r−1 for every prime r dividing F. For the second, write F_s=(256^s+1)/257. Before the first branch the eight successive candidate vertices are x_j=1+(F−1)/2^j, 0≤j≤7. For each odd q≤K other than 257, Fermat gives 256^ℓ≡256 mod q. Thus F≡1 mod q and x_j+1≡2 mod q. Also 256^(ℓ−1)≡1 mod 257³. Indeed ℓ−1 is a multiple of 2·257² and 256²≡1 mod 257, so two successive 257th powers lift the divisibility by two further powers of 257. It follows that F≡1 mod 257². No x_j+1 has a factor 257, and all its ordinary factors exceed K.
+
+The initial seven unary shifts therefore yield x_(j+1). The eighth, when unary, yields y=F_(ℓ−2) because x_7+1=512y. None can end at a leaf: the odd quotient at every shift is greater than one, since ℓ≥241. The factorization of each shift into its ordinary children, 2, and 257 is exact, and its ordinary factors are distinct.
+
+It remains to exclude y from the ordinary inventory. Modulo 257³, multiplication by 256 gives 256·(256^(ℓ−2)+1)≡257, hence 256y≡1 mod 257². Consequently 256(y+1)≡257 mod 257² and exactly one 257 divides y+1. Also y≡1 mod 4, 3, and 5 by the definition of F_s with s positive and odd: modulo 4 the numerator and denominator are 1, and modulo 3 and 5 they are both 2. Thus y+1=2·257·u, where u is odd, has no factor 257 or 5, and is 2 mod 3. Some prime divisor of u must be 2 mod 3. If y were ordinary, every such prime divisor would also be ordinary by the original balance. Yet 5 is the only ordinary prime that is 2 mod 3: 5 already supplies 3 in its shift and ordinary supply is unique. This contradiction proves the second conclusion.
+
+In particular a uniform bound K on the smaller prime of every source pair and every reachable shift pair would exclude this full arithmetic progression of prime indices, independently of e. Existence of a candidate unitary-perfect number with index in the progression is not asserted. The progression argument is a paper proof. Its eight-step identity and root congruence have separate Lean proofs in BinaryFermatEightStep.lean and GreedySourceNinetySix.lean. The forest identities and predecessor credit are in LargestChildForest.lean.
