@@ -17,3 +17,14 @@ The fibre is downward closed outside 2 and 257. The ordinary supplier of any ord
     2^(8ℓ) ≤ FixedWideBinarySlice.cap (2(W+E)+1) (257^(E+1)).
 
 Conversely a bound on ℓ bounds F and hence all its prime factors. Each ordinary child is strictly smaller than its supplying prime, so every vertex of the fibre is at most F. This bounds W as well. The argument establishes the equivalence and leaves open whether this width is uniformly bounded at fixed E.
+
+## Localizing the compulsory wide primes
+
+For each E and Y≥2 there is a computable t=t(E,Y) such that 8ℓ≥t forces a wide vertex of this same fibre in (Y,2^t]. In particular the wide vertices demanded by a moving prime index cannot all escape to infinity at once.
+
+Here are explicit choices. Let U₀=2 and iterate 2(E+Y) times:
+Hᵢ=max(3,Y,2·257^E·Uᵢ!), Uᵢ₊₁=1+Hᵢ·2^Hᵢ. Put F₀ equal to the last Uᵢ. Choose t≥1 with 2^t≥Y and 2^t>257^(E+1)·F₀!·(2E+2t+5).
+
+If the interval had no wide vertex, truncate the fibre to p≤2^t. The proof in [EffectiveWidePrimeIntervals.md](EffectiveWidePrimeIntervals.md) applies inside this downward-closed truncation. It has at most E marked vertices, Y wide vertices, and E+Y leaves, hence at most 2(E+Y) vertices that are wide, marked, or branching. In a narrow exceptional shift the 257-part is at most 257^E and the ordinary child product divides the factorial of the previous cutoff. On each intervening string Fermat's theorem forces a stop. Thus every truncated vertex is at most F₀.
+
+Its truncated Euler product H has denominator dividing F₀!. The exact identity yields BH<A, so 1−BH/A≥1/(A·F₀!). The logarithmic gap log(A/(BH)) is at least that large. On the other hand, it is the sum of log(1+1/X) and the log Euler factors for p>2^t in this fibre. The shell estimate applies within the fibre with at most E marks, giving the upper bound (2E+2t+5)/2^t. This contradicts the choice of t. The argument is a paper consequence of the shell and localization estimates.
