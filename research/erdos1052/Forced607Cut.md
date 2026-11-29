@@ -16,3 +16,6 @@ Use the whole-forest bound Whole257CutTail.actual_cut at T. In its notation S is
     M(P) ≤ M(L) ((T+1)/(T-1))^|L| T/(T-12).
 
 The exact rational right sides are below 1.998318 and 1.999717 respectively. Both contradict the required mass. This establishes the 607 implication. The finite arithmetic uses integers and rational comparisons throughout. The file VerifyForced607Cut.py is a standalone replay in standard Python. This note is the paper proof with computational certificates; the end-to-end Lean proof has a separate audit.
+
+
+**Related framework result.** For a≥64 and a≡8 modulo 16, @RobVanProd's earlier checked support classification already implies 607 and at least one of 3967 and 4111 when 1783 is absent. That classification also treats 1783 present and credits @wtho704's forced core. The cut argument here gives an independent certificate directly from integer balance for a≥24 and e≥2, without a residue condition on a. [Earlier reduction](https://github.com/lefttosolve2/open-math-agents/pull/48459) · [Merged proof](https://github.com/lefttosolve2/open-math-agents/commit/b94cea4f72db8392057ed0deee6cd46f01a1fbce)
