@@ -1,0 +1,23 @@
+import K19Index11
+import K19Coeff11R8States
+namespace K19Middle.Frozen11.Coeff8
+open JointListKernel Bits Eager Fragments
+set_option maxRecDepth 90000
+set_option maxHeartbeats 0
+theorem node8776 : Closed I LiteralKeys.keys11 state8776 :=
+  Indexed.check _ .close (by decide +kernel)
+theorem node8778 : Closed I LiteralKeys.keys11 state8778 :=
+  Indexed.check _ (.split 228223 .close (.split 263167 .close (.split 524287 .close .close .close) (.split 524287 .close .close .close)) (.invalid true)) (by decide +kernel)
+theorem node8792 : Closed I LiteralKeys.keys11 state8792 :=
+  Indexed.check _ (.split 263167 (.split 524287 .close .close .close) (.split 524287 .close .close (.split 528391 .close .close (.split 1048573 .close (.invalid false) (.split 2029567 .close (.split 2113567 .close .close .close) (.invalid true))))) (.split 524287 .close (.split 528391 .close .close .close) (.split 528391 .close .close .close))) (by decide +kernel)
+theorem node8824 : Closed I LiteralKeys.keys11 state8824 :=
+  Indexed.check _ (.split 524287 .close (.split 528391 .close (.split 1048573 .close (.split 2029567 .close (.split 2113567 .close (.split 2499967 .close (.invalid false) (.split 4194271 .close (.split 4999933 .close (.invalid false) (.split 16842751 .close .close (.split 29212543 (.split 33548287 (.split 33554167 .close (.split 64946143 .close .close (.invalid true)) (.invalid true)) (.invalid false) .close) (.split 33548287 (.split 33554167 (.split 64946143 .close .close (.invalid true)) .close (.invalid true)) (.invalid false) .close) (.invalid true)))) (.invalid true))) .close) (.invalid true)) (.invalid true)) .close) (.split 528391 .close (.split 1048573 .close (.invalid false) (.split 2029567 .close (.split 2113567 .close (.split 2499967 .close (.invalid false) (.split 4194271 .close .close (.invalid true))) .close) (.invalid true))) (.split 1048573 .close (.invalid false) (.split 2029567 (.split 2113567 .close .close .close) (.split 2113567 .close .close (.split 2499967 .close (.invalid false) (.split 4194271 .close (.split 4999933 .close (.invalid false) (.split 16842751 .close .close (.split 29212543 (.split 33548287 (.split 33554167 .close .close (.invalid true)) (.invalid false) .close) .close (.invalid true)))) (.invalid true)))) (.invalid true))))) (by decide +kernel)
+theorem node8925 : Closed I LiteralKeys.keys11 state8925 :=
+  Indexed.check _ (.split 528391 .close (.split 2029567 (.split 2113567 (.split 2499967 .close (.invalid false) (.split 4074991 (.split 4194271 .close (.split 4999933 .close (.invalid false) (.split 16842751 .close .close (.split 29212543 .close (.split 33548287 (.split 33554167 .close (.split 134742007 .close (.invalid false) .close) (.invalid true)) (.invalid false) .close) (.invalid true)))) (.invalid true)) (.split 4194271 (.split 4999933 .close (.invalid false) (.split 16842751 .close .close .close)) .close (.invalid true)) (.invalid true))) .close (.split 2499967 .close (.invalid false) .close)) .close (.invalid true)) .close) (by decide +kernel)
+theorem node8974 : Closed I LiteralKeys.keys11 state8974 :=
+  Indexed.check _ (.split 528391 (.split 1048573 (.split 2029567 (.split 2113567 (.split 2499967 .close (.invalid false) (.split 4074991 (.split 4194271 .close (.split 4999933 .close (.invalid false) (.split 16777183 (.split 16842751 .close .close (.split 29212543 .close (.split 33548287 (.split 33554167 .close .close (.invalid true)) (.invalid false) .close) (.invalid true))) .close (.invalid true))) (.invalid true)) (.split 4194271 (.split 4999933 .close (.invalid false) (.split 16777183 (.split 16842751 .close .close (.split 29212543 .close (.split 33548287 (.split 67108351 .close .close (.invalid true)) (.invalid false) .close) (.invalid true))) .close (.invalid true))) .close (.invalid true)) (.invalid true))) .close (.split 2499967 .close (.invalid false) .close)) .close (.invalid true)) .close (.invalid true)) .close .close) (by decide +kernel)
+theorem node9038 : Closed I LiteralKeys.keys11 state9038 :=
+  Indexed.check _ .close (by decide +kernel)
+theorem node9039 : Closed I LiteralKeys.keys11 state9039 :=
+  Indexed.check _ (.split 524287 (.split 528391 .close .close (.split 2029567 (.split 2113567 .close (.split 2499967 .close (.invalid false) .close) .close) (.split 2113567 (.split 2499967 .close (.invalid false) .close) .close .close) (.invalid true))) .close (.split 528391 (.split 1048573 (.split 2029567 (.split 2113567 .close (.split 2499967 .close (.invalid false) .close) .close) (.split 2113567 (.split 2499967 .close (.invalid false) .close) .close .close) (.invalid true)) (.invalid false) .close) .close .close)) (by decide +kernel)
+end K19Middle.Frozen11.Coeff8
