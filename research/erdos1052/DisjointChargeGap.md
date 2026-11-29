@@ -1,5 +1,7 @@
 # Large prime factors of the odd part of the repeated exponent
 
+**Prior result, 29 November 2026.** On the sole-repeated-257 branch, @Krgrocon had already excluded the entire layer v₂(e)=23, including e=8,388,608. The numerical restrictions below on that layer are redundant. The charge arguments may still be applied under their stated hypotheses elsewhere. [Merged Lean proof, PR #59777](https://github.com/lefttosolve2/open-math-agents/pull/59777)
+
 Let n be unitary perfect, with 257 its only repeated odd prime, and write e=v₂₅₇(n). On the layer v₂(e)=23, **either e=8,388,608 or every prime divisor of e/8,388,608 is at least 48,221**. In the latter case e≥404,507,066,368. On the layer v₂(e)=24 the corresponding uniform lower bound on the prime divisors of e/16,777,216 is 41.
 
 ## The small remaining mass
