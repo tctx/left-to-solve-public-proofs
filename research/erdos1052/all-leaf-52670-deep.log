@@ -1,0 +1,4 @@
+52670 (0, 1, 0) {'visited': 9, 'max_depth': 3, 'repeated_closed': 2, 'binary_closed': 3}
+eligible small primes: 91 cutoff: 100000000000000000
+aggregate: {'viable_placements': 1, 'visited': 9, 'max_depth': 3}
+unresolved indices: []
