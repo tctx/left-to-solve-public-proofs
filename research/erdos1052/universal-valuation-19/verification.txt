@@ -1,0 +1,4 @@
+Lean 4.33.1 kernel output from the final module checks
+'Universal257Exponent.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal257Exponent.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Universal257Exponent.divides_524288' depends on axioms: [propext, Classical.choice, Quot.sound]
