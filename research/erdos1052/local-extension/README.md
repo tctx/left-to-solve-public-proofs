@@ -10,3 +10,5 @@ python3 local_extension.py .. 235566 237183 264910 --receipt regenerated.json
 ```
 
 Replay uses only Python's standard library. Regeneration uses the factor executable when small trial divisors are exhausted. Missing or inconclusive factorization keeps a candidate, so regeneration with a different factor implementation can give a less selective inventory. The stored receipt gives explicit divisors for replay.
+
+The second receipt adds 59 shallow pairs for case 311705 and 12 for 433777. Replay all 71 with `python3 replay_extension.py .. receipt-b.json`. Across both receipts the alternative `trees.json` contains 30 search trees shared among 95 pairs. Their 82 nodes comprise 26 splits on single labels, 51 interval inequalities and five incompatible parent pairs. Run `python3 audit_trees.py` in this directory to check all decisions against the exact integer witnesses and the mapping to each support pair. These are conditional certificates for the listed small supports and allowed outer inventories.
