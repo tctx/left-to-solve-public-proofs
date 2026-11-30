@@ -1,0 +1,5 @@
+/Users/tommy/Documents/Experimenting/open-math-agents/.oma/scratch/K19Physical11Progress.lean:9:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'ConcreteFrozen11.ten_suffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteFrozen11.registered_from_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
