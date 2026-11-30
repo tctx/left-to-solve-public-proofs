@@ -6,7 +6,7 @@ namespace DyadicTall257
 
 private theorem fixed : ∀r : Fin 257, (r.val^256)%257=0 ∨ (r.val^256)%257=1 := by decide +kernel
 
-private theorem stable (q j : Nat) :
+theorem stable (q j : Nat) :
     q^(2^(8+j)) % 257=0 ∨ q^(2^(8+j)) % 257=1 := by
   induction j with
   | zero =>
