@@ -76,7 +76,7 @@ def solve(level,root,width,global_mass=0):
         if global_mass:
             mn,md=lower(c|d)
             if mn>=2*md:return 'H'
-            if upper(a|b)*(1<<80) <= scale*(2*(1<<80)-4):return 'L'
+            if upper(a|b)*(1<<80) <= scale*(2*(1<<80)-3):return 'L'
         if keys.rejects((*lower(c),*lower(d),upper(a),upper(b))):return 'c'
         return ''
     st=(full,full,0,0)
