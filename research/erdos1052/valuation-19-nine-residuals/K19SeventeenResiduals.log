@@ -1,0 +1,6 @@
+../scratch/K19SeventeenResiduals.lean:4:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'Official1783Nineteen.actual_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Official1783Nineteen.count_seventeen' does not depend on any axioms
+'Official1783Nineteen.third_from_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
