@@ -1,0 +1,2 @@
+'K19ShallowGeneral.widen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K19ShallowGeneral.reject_at' depends on axioms: [propext, Classical.choice, Quot.sound]

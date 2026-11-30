@@ -1,0 +1,2 @@
+'K19ShallowCases.width518130' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K19ShallowCases.rejected518130' depends on axioms: [propext, Classical.choice, Quot.sound]
