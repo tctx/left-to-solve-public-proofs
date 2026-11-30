@@ -1,0 +1,5 @@
+'K19ShallowMask.pool_eq' does not depend on any axioms
+'_private.K19ShallowMask.0.K19ShallowMask.aboveOK' depends on axioms: [propext]
+'_private.K19ShallowMask.0.K19ShallowMask.clashOK' depends on axioms: [propext]
+'K19ShallowMask.above_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K19ShallowMask.clash_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

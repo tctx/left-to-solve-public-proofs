@@ -1,0 +1,2 @@
+'K19ShallowPhysical.widen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K19ShallowPhysical.reject65739' depends on axioms: [propext, Classical.choice, Quot.sound]
