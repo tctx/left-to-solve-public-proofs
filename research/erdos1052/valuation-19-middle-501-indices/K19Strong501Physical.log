@@ -1,0 +1,6 @@
+'ConcreteNine11.rejects_535' depends on axioms: [propext, Classical.choice, Quot.sound]
+/Users/tommy/Documents/Experimenting/open-math-agents/.oma/scratch/K19Strong501Physical.lean:53:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'K19Middle501.physical_among_501' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K19Middle501.registered_from_480' depends on axioms: [propext, Classical.choice, Quot.sound]
