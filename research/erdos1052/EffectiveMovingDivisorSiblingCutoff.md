@@ -2,7 +2,7 @@
 
 Fix E≥1 and K≥2. On the sole-repeated-257 branch with a=8m, m odd and e≤E, there is an effectively computable N(E,K) such that every positive divisor d∣m with d>N(E,K) forces two distinct ordinary seed roots above K or two distinct immediate ordinary children above K at some vertex of its canonical fibre. This includes composite and nonsquarefree d and does not assume bounded width.
 
-The construction below strengthens [MovingDivisorLargeSiblingPair.md](MovingDivisorLargeSiblingPair.md) by giving one finite recursion over whole prime powers. For the original supply balance we use the divisor-count result τ(m)≤e of [Fixed257Divisors.md](Fixed257Divisors.md), the pointwise exclusion of a unary unmarked fibre from [CyclotomicLeafBudget.md](CyclotomicLeafBudget.md), and the positive-sign fork from [BinaryEvenRadicalFork.lean](BinaryEvenRadicalFork.lean). As usual 97 is impossible because 97+1=2·7² and ordinary supply is squarefree.
+The construction below strengthens [MovingDivisorLargeSiblingPair.md](MovingDivisorLargeSiblingPair.md) by giving one finite recursion over whole prime powers. For the original supply balance we use the divisor-count result τ(m)≤e of [Fixed257Divisors.md](Fixed257Divisors.md), the pointwise exclusion of a unary unmarked fibre from [CyclotomicLeafBudget.md](CyclotomicLeafBudget.md), and the positive-sign fork from [BinaryEvenRadicalFork.lean](BinaryEvenRadicalFork.lean). As usual 97 is impossible because 97+1=2·7² and ordinary supply is squarefree. On this physical branch the binary seed has 257-valuation exactly one, already supplied by F₁=257. Consequently every F_u with u>1 dividing m is coprime to 257. Equivalently 257 cannot divide m, also directly by LTE.
 
 ## Uniform leading estimate at one stage
 
@@ -22,7 +22,7 @@ Nonvanishing holds by parity. Therefore G=H−ceil(log₂|E₀|) satisfies G≥8
 
 ## Excluding the exact collapse, including unary fibres
 
-Assume there is no large sibling pair. Take the path following the unique large root and the unique large child whenever they exist. The product of all omitted roots and immediate off-path children divides K! by their distinctness. Include these factors and previously spent powers of 257 in the path denominator M, initially also including M₀. It stays odd and M≤M*=M₀ K! 257ᴱ. For p on the path use the offset D=Mp−A·2ᴿ, where R counts remaining dyadic shifts from H.
+Assume there is no large sibling pair. If there is a root above K, follow that unique large root and the unique large child whenever one exists, and then continue to any terminal prime. If there is no large root, take any root-to-leaf path. Such a path exists because F_d>1 and the forest is finite. In this case all vertices are at most K. The product of all omitted roots and immediate off-path children divides K! by their distinctness. Include these factors and previously spent powers of 257 in the path denominator M, initially also including M₀. It stays odd and M≤M*=M₀ K! 257ᴱ. For p on the path use the offset D=Mp−A·2ᴿ, where R counts remaining dyadic shifts from H.
 
 A collapse D+M=0 would give M(p+1)=A·2ᴿ. We exclude it whenever R≥0.
 
