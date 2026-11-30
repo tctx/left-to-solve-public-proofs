@@ -1,0 +1,2 @@
+'ConcreteFrozen11.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteFrozen11.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
