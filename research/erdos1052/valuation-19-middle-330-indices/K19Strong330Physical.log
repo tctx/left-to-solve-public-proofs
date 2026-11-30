@@ -1,0 +1,7 @@
+/Users/tommy/Documents/Experimenting/open-math-agents/.oma/scratch/K19Strong330Physical.lean:25:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'Concrete13Ranges65.rejects_65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteTwelve11.rejects_691' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K19Middle330.physical_among_330' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K19Middle330.registered_from_309' depends on axioms: [propext, Classical.choice, Quot.sound]
