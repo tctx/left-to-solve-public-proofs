@@ -1,0 +1,2 @@
+'K19MiddleCombined.registered_from_660' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K19MiddleCombined.physical_index_among_681' depends on axioms: [propext, Classical.choice, Quot.sound]
