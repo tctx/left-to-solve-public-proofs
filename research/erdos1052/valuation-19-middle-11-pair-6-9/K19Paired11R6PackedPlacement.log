@@ -1,0 +1,2 @@
+/Users/tommy/Documents/Experimenting/open-math-agents/.oma/scratch/K19Paired11R6PackedPlacement.lean:9:59: warning: exponent 257 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'K19Middle.Frozen11.Paired6.placements' depends on axioms: [propext, Quot.sound]
