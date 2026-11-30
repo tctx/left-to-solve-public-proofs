@@ -1,0 +1,8 @@
+../scratch/K19ThirdCombined.lean:11:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'K19TwoCut264910.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K19TwoCut311705.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K19TwoCut433777.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K19TwoCut237183.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Official1783Nineteen.third_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
