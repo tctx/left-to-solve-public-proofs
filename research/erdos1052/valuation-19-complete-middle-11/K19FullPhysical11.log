@@ -1,0 +1,2 @@
+'ConcreteFrozen11.cutoff_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteFrozen11.registered_of_other_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
